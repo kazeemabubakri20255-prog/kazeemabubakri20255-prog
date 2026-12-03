@@ -119,6 +119,7 @@ Currently learning:
 - **C** and **data structures and algorithms**
 - **Backend development** with FastAPI and PostgreSQL, through SENTRIX
 - **API security testing,** beyond the browser-driven flows above
+- **ISC2 Certified in Cybersecurity (CC)**, in progress
 
 ---
 
@@ -137,5 +138,4 @@ Winner, FORTIFY 2026 Security Challenge, NITHUB Cybersecurity Community, Univers
 
 ---
 
-[GitHub](https://github.com/kazeemabubakri20255-prog)
-<!-- Add LinkedIn / email here once confirmed. -->
+[GitHub](https://github.com/kazeemabubakri20255-prog) · [LinkedIn](https://www.linkedin.com/in/kazeem-abubakri-9b8209386)
