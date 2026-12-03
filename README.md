@@ -35,6 +35,14 @@ Each write-up below records the evidence, the root cause, the impact, and the re
 
 #### Selected work
 
+**[bola-probe](https://github.com/kazeemabubakri20255-prog/bola-probe)**
+A Python CLI that tests APIs for broken object-level authorization (OWASP API1:2023).
+It replays each object request as its owner and as every other identity, then compares the responses
+to separate real leaks from refusals and from "200 with an error body" cases that need a human look.
+It's read-only by default, ships with a local demo API in vulnerable and fixed modes,
+and CI runs a test matrix plus an end-to-end scan against the demo.
+`Python` `httpx` `pytest` `GitHub Actions`
+
 **[metasploitable2-pentest-report](https://github.com/kazeemabubakri20255-prog/metasploitable2-pentest-report)**
 Full internal penetration test of Metasploitable 2, structured on PTES.
 15 findings rated by severity, each with proof of concept, impact, and remediation:
@@ -112,13 +120,14 @@ Used in published work:
 
 - **Security testing:** Burp Suite, sqlmap, Nmap, Metasploit Framework, MobSF, Wireshark, GoPhish
 - **Languages:** Python, Bash, JavaScript, HTML/CSS, SQL
+- **Engineering:** pytest, Ruff, GitHub Actions, Git
 - **Environments:** Kali Linux, Oracle VirtualBox (host-only lab networks), Docker, Termux on Android
 
 Currently learning:
 
 - **C** and **data structures and algorithms**
 - **Backend development** with FastAPI and PostgreSQL, through SENTRIX
-- **API security testing,** beyond the browser-driven flows above
+- **API security testing,** beyond the access-control checks bola-probe automates
 - **ISC2 Certified in Cybersecurity (CC)**, in progress
 
 ---
