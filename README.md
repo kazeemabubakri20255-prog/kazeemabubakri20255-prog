@@ -118,7 +118,7 @@ through sandboxed SMTP, OSINT-based pretexting mapped to MITRE ATT&CK T1598, and
 
 Ongoing logs:
 [Kali tool deep dives](https://github.com/kazeemabubakri20255-prog/kali-tool-deep-dives) (origin, internals and failure modes of individual tools) ·
-[OverTheWire Bandit](https://github.com/kazeemabubakri20255-prog/bandit-pracrice) (34 levels written up)
+[OverTheWire Bandit](https://github.com/kazeemabubakri20255-prog/bandit-practice) (34 levels written up)
 
 ---
 
