@@ -117,7 +117,7 @@ through sandboxed SMTP, OSINT-based pretexting mapped to MITRE ATT&CK T1598, and
 - 2026-09 · [Network traffic flow analysis](https://github.com/kazeemabubakri20255-prog/wireshark) · DNS → TCP → HTTP → TLS 1.3
 
 Ongoing logs:
-[100 days of Kali tools](https://github.com/kazeemabubakri20255-prog/100-days-of-kali-tools) (origin, internals, and failure modes of one tool per day) ·
+[Kali tool deep dives](https://github.com/kazeemabubakri20255-prog/kali-tool-deep-dives) (origin, internals and failure modes of individual tools) ·
 [OverTheWire Bandit](https://github.com/kazeemabubakri20255-prog/bandit-pracrice) (34 levels written up)
 
 ---
