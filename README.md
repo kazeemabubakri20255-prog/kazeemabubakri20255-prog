@@ -1,3 +1,5 @@
+<img align="right" width="132" src="assets/mark.svg" alt="Split-shield mark with a scan line sweeping down it">
+
 ### Kazeem Abubakri
 
 Computer Science student at the University of Lagos, working toward application security.
