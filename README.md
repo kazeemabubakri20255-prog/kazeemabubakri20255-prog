@@ -37,6 +37,15 @@ Each write-up below records the evidence, the root cause, the impact, and the re
 
 #### Selected work
 
+**[SENTRIX](https://github.com/kazeemabubakri20255-prog/strix)**
+An open-source web application security assessment platform. It runs passive, non-destructive checks
+only against sites whose ownership has been proven with a DNS TXT record, records the evidence for every
+result, and turns each run into a PDF report. The scanning engine has 31 checks behind an SSRF-safe
+network layer: URLs are parsed strictly, only public addresses are allowed, the resolved IP is pinned and every redirect is re-validated.
+A check never passes by default: if it can't observe what it needs, it reports `NOT_TESTED` or `ERROR`.
+Scanner workers hold no database credentials. The repo includes 13 architecture decision records and 266 tests across the engine, API, worker and web app.
+`Python` `FastAPI` `PostgreSQL` `Celery` `Next.js` `TypeScript` `Docker`
+
 **[bola-probe](https://github.com/kazeemabubakri20255-prog/bola-probe)**
 A Python CLI that tests APIs for broken object-level authorization (OWASP API1:2023).
 It replays each object request as its owner and as every other identity, then compares the responses
@@ -93,9 +102,6 @@ Polls `termux-wifi-scaninfo`, stores each scan in SQLite, and flags access point
 Social engineering assessment against a fictional company in an isolated lab: a GoPhish campaign
 through sandboxed SMTP, OSINT-based pretexting mapped to MITRE ATT&CK T1598, and awareness training material.
 
-**In progress: SENTRIX.** An open-source web application security assessment platform
-(Next.js frontend, FastAPI scanner service). Still in development; the code will be published in [strix](https://github.com/kazeemabubakri20255-prog/strix).
-
 ---
 
 #### Notes and write-ups
@@ -121,14 +127,14 @@ Ongoing logs:
 Used in published work:
 
 - **Security testing:** Burp Suite, sqlmap, Nmap, Metasploit Framework, MobSF, Wireshark, GoPhish
-- **Languages:** Python, Bash, JavaScript, HTML/CSS, SQL
+- **Languages:** Python, TypeScript, Bash, JavaScript, HTML/CSS, SQL
+- **Backend and web:** FastAPI, PostgreSQL, Celery, Next.js, Docker Compose
 - **Engineering:** pytest, Ruff, GitHub Actions, Git
 - **Environments:** Kali Linux, Oracle VirtualBox (host-only lab networks), Docker, Termux on Android
 
 Currently learning:
 
 - **C** and **data structures and algorithms**
-- **Backend development** with FastAPI and PostgreSQL, through SENTRIX
 - **API security testing,** beyond the access-control checks bola-probe automates
 - **ISC2 Certified in Cybersecurity (CC)**, in progress
 
