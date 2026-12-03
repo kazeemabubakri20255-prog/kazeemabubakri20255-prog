@@ -37,7 +37,7 @@ Each write-up below records the evidence, the root cause, the impact, and the re
 
 #### Selected work
 
-**[SENTRIX](https://github.com/kazeemabubakri20255-prog/strix)**
+**[SENTRIX](https://github.com/kazeemabubakri20255-prog/sentrix)**
 An open-source web application security assessment platform. It runs passive, non-destructive checks
 only against sites whose ownership has been proven with a DNS TXT record, records the evidence for every
 result, and turns each run into a PDF report. The scanning engine has 31 checks behind an SSRF-safe
