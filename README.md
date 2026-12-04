@@ -58,8 +58,10 @@ vulnerable and fixed modes. CI runs a Python 3.10–3.13 test matrix plus an end
 **[secheaders](https://github.com/kazeemabubakri20255-prog/secheaders)**: HTTP security header auditor<br>
 *Problem:* missing or weak response headers (HSTS, CSP, framing, cookie flags) are easy to ship and easy to miss.<br>
 *How:* one read-only request; grades each header and `Set-Cookie` flag as pass, warn or fail, scores the site A–F,
-and exits non-zero so it can gate a CI pipeline. Ships with a hardened demo server.<br>
-`Python` `httpx` `pytest` `GitHub Actions`
+and exits non-zero so it can gate a CI pipeline. Also runs as a [web app](https://voluble-sorbet-a26586.netlify.app)
+whose server-side fetcher is hardened against SSRF: every resolved address checked, the connection pinned
+to it, and every redirect re-validated.<br>
+`Python` `JavaScript` `Netlify Functions` `pytest` `GitHub Actions`
 
 **[vampi-api-security-lab](https://github.com/kazeemabubakri20255-prog/vampi-api-security-lab)**: API security assessment<br>
 A hands-on assessment of the VAmPI vulnerable API: account takeover through an unauthorized password change,
