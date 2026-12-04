@@ -55,6 +55,13 @@ separate leaks from refusals and from "200 with an error body" cases that need a
 vulnerable and fixed modes. CI runs a Python 3.10–3.13 test matrix plus an end-to-end scan against the demo.<br>
 `Python` `httpx` `pytest` `GitHub Actions`
 
+**[vampi-api-security-lab](https://github.com/kazeemabubakri20255-prog/vampi-api-security-lab)**: API security assessment<br>
+A hands-on assessment of the VAmPI vulnerable API: account takeover through an unauthorized password change,
+mass assignment to self-grant admin, BOLA on object reads, an unauthenticated debug endpoint leaking every
+plaintext password, and username enumeration. Five findings mapped to the OWASP API Top 10 (2023), with the
+BOLA finding cross-checked using bola-probe.<br>
+`API security` `OWASP API Top 10` `BOLA` `Docker`
+
 **[metasploitable2-pentest-report](https://github.com/kazeemabubakri20255-prog/metasploitable2-pentest-report)**: internal penetration test<br>
 A PTES-structured assessment of Metasploitable 2: 15 findings rated by severity, each with proof of concept,
 impact and remediation, including the vsftpd 2.3.4 and UnrealIRCd backdoors, Samba `usermap_script`, distcc RCE, and default
@@ -113,7 +120,7 @@ Used in published work:
 
 #### Current learning
 
-- **API security testing** against purpose-built labs (crAPI, VAmPI), beyond the access-control checks bola-probe automates
+- **API security testing** against purpose-built labs — [VAmPI done](https://github.com/kazeemabubakri20255-prog/vampi-api-security-lab), crAPI next
 - **Detection and security operations**: reading what attacks leave in logs, the defender's side of the lab work above
 - **C** and **data structures and algorithms**
 - **ISC2 Certified in Cybersecurity (CC)**, in progress
