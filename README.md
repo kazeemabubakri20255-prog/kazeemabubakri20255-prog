@@ -66,8 +66,8 @@ to it, and every redirect re-validated.<br>
 **[vampi-api-security-lab](https://github.com/kazeemabubakri20255-prog/vampi-api-security-lab)**: API security assessment<br>
 A hands-on assessment of the VAmPI vulnerable API: account takeover through an unauthorized password change,
 mass assignment to self-grant admin, BOLA on object reads, an unauthenticated debug endpoint leaking every
-plaintext password, and username enumeration. Five findings mapped to the OWASP API Top 10 (2023), with the
-BOLA finding cross-checked using bola-probe.<br>
+plaintext password, and username enumeration. Five findings mapped to the OWASP API Top 10 (2023),
+all confirmed by hand with curl.<br>
 `API security` `OWASP API Top 10` `BOLA` `Docker`
 
 **[metasploitable2-pentest-report](https://github.com/kazeemabubakri20255-prog/metasploitable2-pentest-report)**: internal penetration test<br>
