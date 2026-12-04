@@ -9,7 +9,7 @@ and write up what I find: the flaw, the request that exploits it, and the change
 A scanner result is a lead, not a finding, and a vulnerability isn't understood until I can explain the fix.
 All testing here was done in isolated labs against targets that were deliberately vulnerable, provided for practice, or my own.
 
-Lagos, Nigeria
+Lagos, Nigeria · [Portfolio](https://kazeem-abubakri.netlify.app) · [CV](https://kazeem-abubakri.netlify.app/kazeem-abubakri-cv.pdf)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/access-control-dark.svg">
@@ -158,4 +158,4 @@ Winner, FORTIFY 2026 Security Challenge, NITHUB Cybersecurity Community, Univers
 
 #### Contact
 
-[LinkedIn](https://www.linkedin.com/in/kazeem-abubakri-9b8209386) · [GitHub](https://github.com/kazeemabubakri20255-prog)
+[Portfolio](https://kazeem-abubakri.netlify.app) · [LinkedIn](https://www.linkedin.com/in/kazeem-abubakri-9b8209386) · [GitHub](https://github.com/kazeemabubakri20255-prog)
