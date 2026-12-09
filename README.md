@@ -51,8 +51,9 @@ and the score always shows its coverage. The repo has 13 architecture decision r
 *Problem:* broken object-level authorization (OWASP API1:2023) returns a normal `200 OK`, so scanners miss it.<br>
 *How:* replays each object request as its owner and as every other identity, then compares the responses to
 separate leaks from refusals and from "200 with an error body" cases that need a human look.<br>
-*Notable:* read-only by default, tokens are read from the environment, and it ships with a local demo API in
-vulnerable and fixed modes. CI runs a Python 3.10–3.13 test matrix plus an end-to-end scan against the demo.<br>
+*Notable:* read-only by default, tokens are read from the environment, owner-only markers catch leaks
+in reshaped responses, and findings export as SARIF for GitHub code scanning or as Markdown report drafts
+with credentials redacted. CI runs a Python 3.10–3.13 test matrix plus an end-to-end scan against a demo API.<br>
 `Python` `httpx` `pytest` `GitHub Actions`
 
 **[secheaders](https://github.com/kazeemabubakri20255-prog/secheaders)**: HTTP security header auditor<br>
@@ -62,6 +63,14 @@ and exits non-zero so it can gate a CI pipeline. Also runs as a [web app](https:
 whose server-side fetcher is hardened against SSRF: every resolved address checked, the connection pinned
 to it, and every redirect re-validated.<br>
 `Python` `JavaScript` `Netlify Functions` `pytest` `GitHub Actions`
+
+**[scope-check](https://github.com/kazeemabubakri20255-prog/scope-check)**: bug bounty scope checker<br>
+*Problem:* testing an asset that isn't in a program's scope breaks its rules, and scope lists are easy to misread.<br>
+*How:* reads a HackerOne scope CSV or a plain list and marks each URL, host or IP in scope, out of scope or not listed,
+naming the entry that decided it. `--filter` drops out-of-scope hosts from recon output in a pipeline.<br>
+*Notable:* conservative by design: exclusions always win, `*.example.com` doesn't cover the apex, paths match whole
+segments, and hostnames are never resolved to match an IP range. No dependencies; it never contacts a target.<br>
+`Python` `pytest` `GitHub Actions`
 
 **[vampi-api-security-lab](https://github.com/kazeemabubakri20255-prog/vampi-api-security-lab)**: API security assessment<br>
 A hands-on assessment of the VAmPI vulnerable API: account takeover through an unauthorized password change,
