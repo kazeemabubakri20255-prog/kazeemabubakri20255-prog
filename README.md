@@ -64,6 +64,14 @@ whose server-side fetcher is hardened against SSRF: every resolved address check
 to it, and every redirect re-validated.<br>
 `Python` `JavaScript` `Netlify Functions` `pytest` `GitHub Actions`
 
+**[ledgerline](https://github.com/kazeemabubakri20255-prog/ledgerline)**: vulnerable API lab<br>
+*Problem:* practice targets for API security rarely show the fix next to the flaw, or prove that the fix holds.<br>
+*How:* a fictional wallet API with one challenge for each OWASP API Security Top 10 (2023) risk, from BOLA and
+forged JWTs to SSRF and unsigned payment webhooks. A `secure` mode closes every one in the same codebase.<br>
+*Notable:* tests run every exploit against both modes, and CI starts both Docker containers and exploits them
+over HTTP. Write-ups explain each exploit and fix. Runs only on localhost, as a non-root container.<br>
+`Python` `FastAPI` `SQLite` `JWT` `Docker` `pytest` `GitHub Actions`
+
 **[scope-check](https://github.com/kazeemabubakri20255-prog/scope-check)**: bug bounty scope checker<br>
 *Problem:* testing an asset that isn't in a program's scope breaks its rules, and scope lists are easy to misread.<br>
 *How:* reads a HackerOne scope CSV or a plain list and marks each URL, host or IP in scope, out of scope or not listed,
