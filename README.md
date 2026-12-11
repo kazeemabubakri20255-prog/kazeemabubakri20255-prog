@@ -145,6 +145,7 @@ Used in published work:
 
 #### Current learning
 
+- **Bug bounty hunting** on HackerOne, started December 2026: reading program scope with [scope-check](https://github.com/kazeemabubakri20255-prog/scope-check) before testing anything
 - **API security testing** against purpose-built labs — [VAmPI done](https://github.com/kazeemabubakri20255-prog/vampi-api-security-lab), crAPI next
 - **Detection and security operations**: reading what attacks leave in logs, the defender's side of the lab work above
 - **C** and **data structures and algorithms**
