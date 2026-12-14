@@ -65,7 +65,7 @@ to it, and every redirect re-validated.<br>
 `Python` `JavaScript` `Netlify Functions` `pytest` `GitHub Actions`
 
 **[reconcile](https://github.com/kazeemabubakri20255-prog/reconcile)**: scanner output to one report<br>
-*Problem:* after an engagement, testers merge Nmap and Nuclei output by hand and rewrite the same advice every time.<br>
+*Problem:* after an engagement, testers merge Nmap, Nuclei and Burp output by hand and rewrite the same advice every time.<br>
 *How:* a Go engine parses and deduplicates the scans into one versioned JSON format; a Python layer maps findings
 to MITRE ATT&CK and renders an HTML or Markdown report with a blue-team detection section for each finding.<br>
 *Notable:* duplicates merge only on the same host plus the same CVE or check, hosts named differently by each tool
